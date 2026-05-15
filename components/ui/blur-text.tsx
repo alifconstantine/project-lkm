@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion"; // 1. Tambahkan Variants di sini
 
 interface BlurTextProps {
   text: string;
@@ -11,7 +11,8 @@ interface BlurTextProps {
 export function BlurText({ text, className = "", delay = 0 }: BlurTextProps) {
   const words = text.split(" ");
 
-  const container = {
+  // 2. Tambahkan tipe : Variants di sini
+  const container: Variants = {
     hidden: { opacity: 0 },
     visible: (i = 1) => ({
       opacity: 1,
@@ -19,7 +20,8 @@ export function BlurText({ text, className = "", delay = 0 }: BlurTextProps) {
     }),
   };
 
-  const child = {
+  // 3. Tambahkan tipe : Variants di sini juga
+  const child: Variants = {
     visible: {
       opacity: 1,
       y: 0,
