@@ -268,7 +268,7 @@ export function MateriSection() {
   }, [selectedMateri]);
 
   return (
-    <section id="materi" className="relative z-10 bg-white rounded-t-[60px] px-5 sm:px-10 py-32 flex flex-col items-center">
+    <section id="materi" className={`relative ${selectedMateri ? 'z-[100]' : 'z-10'} bg-white rounded-t-[60px] px-5 sm:px-10 py-32 flex flex-col items-center`}>
       <FadeIn y={30} duration={0.8}>
         <h2 className="font-heading text-[#0C0C0C] text-center mb-20" style={{ fontSize: "clamp(3rem, 12vw, 120px)", lineHeight: 1 }}>
           Materi LKM
