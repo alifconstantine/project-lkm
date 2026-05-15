@@ -7,92 +7,74 @@ const anggotaData = [
   {
     id: "01",
     role: "KETUA",
-    name: "Rakha",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055344_5eff02e0-87a5-41ce-b64f-eb08da8f33db.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055451_e317bf2d-28d4-48cc-86b0-6f72f25b6327.png&w=1280&q=85"
-    ]
+    name: "Rakha Fauzan Nugraha",
+    linkedin: "https://www.linkedin.com/in/rakha-nugraha-3131413a7?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/asrakkiww",
+    photo: "rakha.jpeg"
   },
   {
     id: "02",
     role: "Anggota",
     name: "Alif Farhanul Hakim",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85"
-    ]
+    linkedin: "https://www.linkedin.com/in/alif-farhanul-hakim-b9530133b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/alifff.py",
+    photo: "alif.jpg.jpeg"
   },
   {
     id: "03",
     role: "Anggota",
-    name: "Diwa",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85"
-    ]
+    name: "Diwa Nisfiya Sya'bani",
+    linkedin: "https://www.linkedin.com/in/diwa-nisfiya-sya-bani-018a6a403?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/dnisfiyaa_?igsh=MWI0ZzF4ZnllN2s0eQ==",
+    photo: "diwa.jpeg"
   },
   {
     id: "04",
     role: "Anggota",
-    name: "Fathan",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055344_5eff02e0-87a5-41ce-b64f-eb08da8f33db.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055451_e317bf2d-28d4-48cc-86b0-6f72f25b6327.png&w=1280&q=85"
-    ]
+    name: "Muhammad Fatan Labiba",
+    linkedin: "https://www.linkedin.com/in/muhammad-fatan-labiba-09b805375?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    instagram: "https://www.instagram.com/fatanlabibaa",
+    photo: "fatan.jpeg"
   },
   {
     id: "05",
     role: "Anggota",
-    name: "Hasna",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85"
-    ]
+    name: "Hasna Nazma Syahidah",
+    linkedin: "https://www.linkedin.com/in/hasna-nazma-syahidah-62634340a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/hnzsyy",
+    photo: "hasna.jpeg"
   },
   {
     id: "06",
     role: "Anggota",
     name: "Hifzan",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85"
-    ]
+    linkedin: "https://www.linkedin.com/in/muhammad-ilyas-maulana-62634340a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/mhmmadilyas.m",
+    photo: "hifzan.jpg"
   },
   {
     id: "07",
     role: "Anggota",
-    name: "Ilyas",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055344_5eff02e0-87a5-41ce-b64f-eb08da8f33db.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85"
-    ]
+    name: "Muhammad Ilyas Maulana",
+    linkedin: "https://www.linkedin.com/in/muhammad-ilyas-maulana-62634340a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    instagram: "https://www.instagram.com/mhmmadilyas.m",
+    photo: "ilyas.jpeg"
   },
   {
     id: "08",
     role: "Anggota",
-    name: "Najma",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85"
-    ]
+    name: "Diwanti Najma Tsaqib",
+    linkedin: "https://www.linkedin.com/in/diwanti-najma-tsaqib",
+    instagram: "https://www.instagram.com/dnjtsqb?igsh=azc5c2k0ZnN0b3Rx",
+    photo: "najma.png"
   },
   {
     id: "09",
     role: "Anggota",
-    name: "Silfa",
-    images: [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85",
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85"
-    ]
+    name: "Silfa Fauzani",
+    linkedin: "https://www.linkedin.com/in/silfa-fauzani-4ab653392?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    instagram: "https://www.instagram.com/Silfafb_",
+    photo: "Silfa.jpeg"
   }
 ];
 
@@ -124,16 +106,29 @@ function Card({ project, index, progress, range, targetScale }: { project: any, 
         <div className="flex flex-col md:flex-row gap-4 h-full">
           {/* Left Column (40%) */}
           <div className="w-full md:w-[40%] flex flex-col gap-4">
-            <div className="w-full relative overflow-hidden rounded-[50px] group" style={{ height: "clamp(130px, 16vw, 230px)" }}>
-              <img src={project.images[0]} alt="" className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
-            </div>
-            <div className="w-full relative overflow-hidden rounded-[50px] group" style={{ height: "clamp(160px, 22vw, 340px)" }}>
-              <img src={project.images[1]} alt="" className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
-            </div>
+            {project.linkedin ? (
+              <a href={project.linkedin} target="_blank" rel="noreferrer" className="w-full relative overflow-hidden rounded-[50px] group bg-[#0077b5] flex items-center justify-center hover:bg-[#0077b5]/80 transition-colors" style={{ height: "clamp(130px, 16vw, 230px)" }}>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" className="w-16 h-16 md:w-24 md:h-24 object-contain transition-transform duration-700 ease-out group-hover:scale-110" />
+              </a>
+            ) : (
+              <div className="w-full relative overflow-hidden rounded-[50px] bg-white/5 flex items-center justify-center" style={{ height: "clamp(130px, 16vw, 230px)" }}>
+                <span className="text-white/30 font-medium tracking-widest text-sm uppercase">No LinkedIn</span>
+              </div>
+            )}
+            
+            {project.instagram ? (
+              <a href={project.instagram} target="_blank" rel="noreferrer" className="w-full relative overflow-hidden rounded-[50px] group flex items-center justify-center" style={{ height: "clamp(160px, 22vw, 340px)" }}>
+                <img src="/3c0b5296e29c391d50a7580b3e949a34.jpg" alt="Instagram" className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
+              </a>
+            ) : (
+              <div className="w-full relative overflow-hidden rounded-[50px] bg-white/5 flex items-center justify-center" style={{ height: "clamp(160px, 22vw, 340px)" }}>
+                <span className="text-white/30 font-medium tracking-widest text-sm uppercase">No Instagram</span>
+              </div>
+            )}
           </div>
           {/* Right Column (60%) */}
           <div className="w-full md:w-[60%] relative overflow-hidden rounded-[50px] group h-[300px] md:h-auto">
-            <img src={project.images[2]} alt="" className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+            <img src={project.photo} alt={project.name} className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
           </div>
         </div>
 

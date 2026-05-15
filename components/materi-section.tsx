@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FadeIn } from "./ui/fade-in";
 
@@ -256,103 +256,123 @@ const materiData = [
 ];
 
 export function MateriSection() {
-  const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [selectedMateri, setSelectedMateri] = useState<any | null>(null);
+
+  useEffect(() => {
+    if (selectedMateri) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+    return () => { document.body.style.overflow = 'unset'; }
+  }, [selectedMateri]);
 
   return (
-    <section id="materi" className="relative z-10 bg-white rounded-t-[60px] px-10 py-32 flex flex-col items-center">
+    <section id="materi" className="relative z-10 bg-white rounded-t-[60px] px-5 sm:px-10 py-32 flex flex-col items-center">
       <FadeIn y={30} duration={0.8}>
-        <h2 className="font-heading text-[#0C0C0C] text-center mb-28" style={{ fontSize: "clamp(3rem, 12vw, 120px)", lineHeight: 1 }}>
+        <h2 className="font-heading text-[#0C0C0C] text-center mb-20" style={{ fontSize: "clamp(3rem, 12vw, 120px)", lineHeight: 1 }}>
           Materi LKM
         </h2>
       </FadeIn>
 
-      <div className="w-full max-w-5xl flex flex-col">
-        {materiData.map((item, index) => {
-          const isExpanded = expandedId === item.num;
-
-          return (
-            <FadeIn key={item.num} delay={index * 0.15} y={40}>
-              <motion.div
-                whileHover="hover"
-                initial="initial"
-                onClick={() => setExpandedId(isExpanded ? null : item.num)}
-                className="cursor-pointer flex flex-col md:flex-row items-start md:items-center py-8 md:py-10 border-b border-[#0C0C0C]/15 transition-colors duration-500 ease-out hover:bg-gray-100 rounded-2xl px-6 -mx-6"
-              >
-                <div className="w-full md:w-1/3 mb-4 md:mb-0">
-                  <motion.span
-                    variants={{
-                      initial: { x: 0, scale: 1 },
-                      hover: { x: 20, scale: 1.05 },
-                    }}
-                    transition={{ type: "spring", stiffness: 200, damping: 20 }}
-                    className="font-black text-[#0C0C0C] block"
-                    style={{ fontSize: "clamp(2.5rem, 8vw, 120px)", lineHeight: 0.8 }}
-                  >
-                    {item.num}
-                  </motion.span>
-                </div>
-
-                <div className="w-full md:w-2/3 flex flex-col gap-2 overflow-hidden">
-                  <h3 className="font-medium uppercase text-[#0C0C0C]" style={{ fontSize: "clamp(1rem, 2vw, 1.8rem)" }}>
-                    {item.title}
-                  </h3>
-                  {item.pemateri && (
-                    <p className="text-sm md:text-base font-semibold text-[#0C0C0C]/50 mt-[-0.25rem] mb-2 uppercase tracking-wider">
-                      Pemateri: {item.pemateri}
-                    </p>
-                  )}
-                  <AnimatePresence>
-                    {isExpanded && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0, marginTop: 0 }}
-                        animate={{ height: "auto", opacity: 1, marginTop: "0.5rem" }}
-                        exit={{ height: 0, opacity: 0, marginTop: 0 }}
-                        transition={{ duration: 0.4, ease: "easeInOut" }}
-                        className="flex flex-col gap-4 overflow-hidden"
-                      >
-                        {item.desc.map((paragraph, pIdx) => {
-                          const isHeader = /^\d+\./.test(paragraph);
-                          const isSubItem = /^[a-z]\.\s/.test(paragraph);
-
-                          if (isSubItem) {
-                            const splitIndex = paragraph.indexOf(':');
-                            if (splitIndex !== -1) {
-                              const boldPart = paragraph.slice(0, splitIndex + 1);
-                              const restPart = paragraph.slice(splitIndex + 1);
-                              return (
-                                <p key={pIdx} className="font-light text-[#0C0C0C]/70 leading-relaxed max-w-2xl ml-4" style={{ fontSize: "clamp(0.85rem, 1.6vw, 1.15rem)" }}>
-                                  <span className="font-semibold text-[#0C0C0C]">{boldPart}</span>
-                                  {restPart}
-                                </p>
-                              );
-                            }
-                            return (
-                              <p key={pIdx} className="font-light text-[#0C0C0C]/70 leading-relaxed max-w-2xl ml-4" style={{ fontSize: "clamp(0.85rem, 1.6vw, 1.15rem)" }}>
-                                {paragraph}
-                              </p>
-                            );
-                          }
-
-                          return (
-                            <p
-                              key={pIdx}
-                              className={`font-light leading-relaxed max-w-2xl ${isHeader ? 'font-semibold text-[#0C0C0C] mt-2' : 'text-[#0C0C0C]/70'
-                                }`}
-                              style={{ fontSize: "clamp(0.85rem, 1.6vw, 1.15rem)" }}
-                            >
-                              {paragraph}
-                            </p>
-                          );
-                        })}
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              </motion.div>
-            </FadeIn>
-          );
-        })}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-7xl">
+        {materiData.map((item, index) => (
+          <FadeIn key={item.num} delay={index * 0.1}>
+            <motion.div
+              whileHover={{ y: -10 }}
+              onClick={() => setSelectedMateri(item)}
+              className="cursor-pointer bg-[#F5F5F7] border border-[#E5E5EA] rounded-[30px] p-8 flex flex-col h-full hover:shadow-2xl transition-all duration-300"
+            >
+              <span className="text-5xl font-black text-[#D1D1D6] mb-4">{item.num}</span>
+              <h3 className="text-2xl font-bold text-[#1C1C1E] mb-4 leading-tight">{item.title}</h3>
+              <p className="text-sm font-semibold text-[#8E8E93] mt-auto pt-4 uppercase tracking-wider border-t border-[#E5E5EA]">
+                Pemateri: {item.pemateri}
+              </p>
+            </motion.div>
+          </FadeIn>
+        ))}
       </div>
+
+      <AnimatePresence>
+        {selectedMateri && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center px-4 py-8 pointer-events-none">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="absolute inset-0 bg-black/60 backdrop-blur-sm pointer-events-auto"
+              onClick={() => setSelectedMateri(null)}
+            />
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 20 }}
+              className="relative w-full max-w-4xl max-h-[90vh] bg-white rounded-[40px] shadow-2xl overflow-hidden pointer-events-auto flex flex-col"
+            >
+              {/* Header */}
+              <div className="flex-shrink-0 p-6 md:p-10 border-b border-[#E5E5EA] flex justify-between items-start bg-[#F5F5F7]/50">
+                <div>
+                  <span className="text-lg font-black text-[#D1D1D6] mb-2 block">Materi {selectedMateri.num}</span>
+                  <h3 className="text-2xl md:text-4xl font-bold text-[#1C1C1E] leading-tight">
+                    {selectedMateri.title}
+                  </h3>
+                  <p className="text-sm md:text-base font-semibold text-[#007AFF] mt-3 uppercase tracking-wider">
+                    Pemateri: {selectedMateri.pemateri}
+                  </p>
+                </div>
+                <button 
+                  onClick={() => setSelectedMateri(null)}
+                  className="p-3 bg-white border border-[#E5E5EA] rounded-full hover:bg-gray-100 transition-colors text-[#1C1C1E] shadow-sm ml-4"
+                >
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+
+              {/* Content */}
+              <div className="overflow-y-auto p-6 md:p-10 flex-grow">
+                <div className="flex flex-col gap-6">
+                  {selectedMateri.desc.map((paragraph: string, pIdx: number) => {
+                    const isHeader = /^\d+\./.test(paragraph);
+                    const isSubItem = /^[a-z]\.\s/.test(paragraph);
+
+                    if (isSubItem) {
+                      const splitIndex = paragraph.indexOf(':');
+                      if (splitIndex !== -1) {
+                        const boldPart = paragraph.slice(0, splitIndex + 1);
+                        const restPart = paragraph.slice(splitIndex + 1);
+                        return (
+                          <p key={pIdx} className="font-light text-[#3A3A3C] leading-relaxed text-[1rem] md:text-lg ml-6">
+                            <span className="font-semibold text-[#1C1C1E]">{boldPart}</span>
+                            {restPart}
+                          </p>
+                        );
+                      }
+                      return (
+                        <p key={pIdx} className="font-light text-[#3A3A3C] leading-relaxed text-[1rem] md:text-lg ml-6">
+                          {paragraph}
+                        </p>
+                      );
+                    }
+
+                    return (
+                      <p
+                        key={pIdx}
+                        className={`font-light leading-relaxed text-[1rem] md:text-lg ${isHeader ? 'font-semibold text-[#1C1C1E] mt-4 text-xl' : 'text-[#3A3A3C]'
+                          }`}
+                      >
+                        {paragraph}
+                      </p>
+                    );
+                  })}
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }
