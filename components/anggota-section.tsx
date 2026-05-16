@@ -49,8 +49,8 @@ const anggotaData = [
     role: "Anggota",
     name: "Hifzan",
     linkedin: "https://www.linkedin.com/in/muhammad-ilyas-maulana-62634340a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    instagram: "https://www.instagram.com/mhmmadilyas.m",
-    photo: "hifzan.jpg"
+    instagram: "https://www.instagram.com/zhan.f_",
+    photo: "hifzan.jpeg"
   },
   {
     id: "07",
